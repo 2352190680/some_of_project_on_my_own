@@ -1,0 +1,1 @@
+while (a[l_yushu]==0)l_yushu--;
